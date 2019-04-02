@@ -1,4 +1,4 @@
-![](ux-portfolio/38823690_2227842287301705_1173598422062596096_n)
+![](https://github.com/OrbitGirl21/ux-portfolio/blob/master/38823690_2227842287301705_1173598422062596096_n.jpg?raw=true)
 
 # 300 Word Bio
 
