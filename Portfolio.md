@@ -14,7 +14,10 @@ What is this? Why does it exist? What are the goals of this portfolio? Bio conte
 
 ## Design
 * What is your brand identity?
-* type, color, ect.
+* type, color, etc.
 * Don't design by google 
 
 ## Projects?
+* "Who's the better artist?"
+* INN Connection
+* Tequila Mockingbird
